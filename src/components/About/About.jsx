@@ -42,15 +42,17 @@ const About = () => {
           </h3>
 
           <p className="mt-6 text-sm sm:text-base md:text-lg text-gray-400 leading-relaxed max-w-xl mx-auto lg:mx-0">
-            I am an Information Technology student awaiting my final semester
-            results, passionate about Full-Stack Web Development. I build modern
-            web applications using React.js, Next.js, FastAPI, Django, MySQL,
-            and MongoDB. I enjoy creating practical solutions, learning new
-            technologies, and improving my software development skills.
+            I am a BS Information Technology graduate specializing in Full-Stack
+            Web Development. I design and develop modern, scalable, and
+            responsive web applications using React.js, Next.js, FastAPI,
+            Django, MySQL, and MongoDB. Passionate about building high-quality
+            software, I continuously expand my technical expertise and apply
+            best practices to deliver efficient, secure, and user-centric
+            digital solutions.
           </p>
 
           <a
-            href="/Muhammad_Mansoor.pdf"
+            href="public\Muhammad_Mansoor_Full_Stack_Developer_CV.pdf"
             download
             target="_blank"
             rel="noopener noreferrer"

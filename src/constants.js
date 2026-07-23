@@ -129,8 +129,8 @@ export const education = [
     id: 0,
     img: Uni_logo,
     school: "The University of Agriculture, Peshawar",
-    date: "Nov 2022 - Progress",
-    desc: "I am currently pursuing a BS in Information Technology, focusing on programming, databases, and web development. I am passionate about learning modern technologies and building real-world projects to grow as an IT professional.",
+    date: "Nov 2022 - Jul 2026",
+    desc: "Completed a Bachelor of Science in Information Technology with a strong foundation in software engineering, programming, database management, and web development. Gained hands-on experience by developing full-stack web applications using modern technologies and applying industry best practices to solve real-world problems.",
     degree: "Bachelor of Science in Information Technology",
   },
 ];
@@ -150,7 +150,7 @@ export const projects = [
     description:"Developed a full-stack Student Management System using FastAPI, React, and MySQL.",
     image:student_managment,
     tags: ["React.js","FastAPI","MySQL"],
-    github: "https://github.com/itsmansoor/restaurant_reservation.git",
+    github: "https://github.com/itsmansoor/student-management-system",
   },
     {
     id: 2,
