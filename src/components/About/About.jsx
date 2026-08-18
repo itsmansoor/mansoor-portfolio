@@ -27,9 +27,7 @@ const About = () => {
                 "Full Stack Developer",
                 "MERN Stack Developer",
                 "Next.js Developer",
-                "FastAPI Developer",
                 "Python Developer",
-                "Django Developer",
               ]}
               speed={100}
               eraseSpeed={50}
