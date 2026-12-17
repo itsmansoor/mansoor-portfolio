@@ -1,9 +1,7 @@
 import React from "react";
-import { education } from "../../constants"; // your education data
+import { education } from "../../constants";
 
 const Education = () => {
-  const edu = education[0]; // only the first education entry
-
   return (
     <section
       id="education"
@@ -18,31 +16,36 @@ const Education = () => {
         </p>
       </div>
 
-      {/* Single Education Card */}
-      <div className="max-w-md mx-auto bg-gray-900 rounded-2xl p-6 sm:p-8 border border-white shadow-2xl backdrop-blur-md shadow-[0_0_20px_1px_rgba(130,69,236,0.3)] transform transition-transform duration-300 hover:scale-105">
-        <div className="flex items-center space-x-4 sm:space-x-6">
-          {/* University Logo */}
-          <div className="w-16 h-16 sm:w-20 sm:h-20 bg-white rounded-md overflow-hidden flex-shrink-0">
-            <img
-              src={edu.img}
-              alt={edu.school}
-              className="w-full h-full object-cover"
-            />
-          </div>
-
-          {/* Degree & School Info */}
-          <div className="flex flex-col justify-between">
-            <div>
-              <h3 className="text-lg sm:text-xl font-semibold text-white">
-                {edu.degree}
-              </h3>
-              <h4 className="text-sm sm:text-md text-gray-300">{edu.school}</h4>
+      {/* Education Cards */}
+      {education.map((edu) => (
+        <div
+          key={edu.id}
+          className="max-w-md mx-auto mb-8 bg-gray-900 rounded-2xl p-6 sm:p-8 border border-white shadow-2xl backdrop-blur-md shadow-[0_0_20px_1px_rgba(130,69,236,0.3)] transform transition-transform duration-300 hover:scale-105"
+        >
+          <div className="flex items-center space-x-4 sm:space-x-6">
+            {/* University Logo */}
+            <div className="w-16 h-16 sm:w-20 sm:h-20 bg-white rounded-md overflow-hidden flex-shrink-0">
+              <img
+                src={edu.img}
+                alt={edu.school}
+                className="w-full h-full object-cover"
+              />
             </div>
-            <p className="text-xs sm:text-sm text-gray-500 mt-1 sm:mt-2">{edu.date}</p>
+
+            {/* Degree & School Info */}
+            <div className="flex flex-col justify-between">
+              <div>
+                <h3 className="text-lg sm:text-xl font-semibold text-white">
+                  {edu.degree}
+                </h3>
+                <h4 className="text-sm sm:text-md text-gray-300">{edu.school}</h4>
+              </div>
+              <p className="text-xs sm:text-sm text-gray-500 mt-1 sm:mt-2">{edu.date}</p>
+            </div>
           </div>
+          <p className="mt-2 text-gray-400 text-sm sm:text-base">{edu.desc}</p>
         </div>
-        <p className="mt-2 text-gray-400 text-sm sm:text-base">{edu.desc}</p>
-      </div>
+      ))}
     </section>
   );
 };

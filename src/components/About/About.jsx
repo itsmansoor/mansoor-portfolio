@@ -1,4 +1,3 @@
-// import React from "react";
 import ReactTypingEffect from "react-typing-effect";
 import Tilt from "react-parallax-tilt";
 import profileImage from "../../assets/profile.png";
@@ -40,13 +39,15 @@ const About = () => {
           </h3>
 
           <p className="mt-6 text-sm sm:text-base md:text-lg text-gray-400 leading-relaxed max-w-xl mx-auto lg:mx-0">
-            I am a BS Information Technology graduate specializing in Full-Stack
-            Web Development. I design and develop modern, scalable, and
-            responsive web applications using React.js, Next.js, FastAPI,
-            Django, MySQL, and MongoDB. Passionate about building high-quality
-            software, I continuously expand my technical expertise and apply
-            best practices to deliver efficient, secure, and user-centric
-            digital solutions.
+            I am a BS Information Technology graduate and Master's student in
+            Artificial Intelligence, specializing in Full-Stack Web Development.
+            I build modern, scalable, and responsive web applications using
+            React.js, Next.js, Node.js, Python, FastAPI, Django, MySQL, and
+            MongoDB. With a growing interest in AI and intelligent systems, I am
+            passionate about combining software engineering with emerging
+            technologies to develop innovative, efficient, and user-centric
+            digital solutions. I continuously expand my technical expertise and
+            strive to write clean, secure, and maintainable code.
           </p>
 
           <a

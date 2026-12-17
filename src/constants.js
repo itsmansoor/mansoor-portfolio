@@ -29,6 +29,7 @@ import Saylani from "./assets/company_logo/Saylani.png";
 
 // Education Section Logo's
 import Uni_logo from "./assets/education_logo/Uni_logo.png";
+import Beykoz_uni_logo from "./assets/education_logo/Beykoz_uni.png";
 
 // Project Section Logo's
 import Tourism_logo from "./assets/work_logo/Tourism.png";
@@ -127,6 +128,14 @@ export const experiences = [
 export const education = [
   {
     id: 0,
+    img: Beykoz_uni_logo,
+    school: "Beykoz University, Istanbul, Türkiye",
+    date: "2026 – Present",
+    desc: "Currently pursuing a Master's degree in Artificial Intelligence, focusing on artificial intelligence concepts, machine learning, intelligent systems, and emerging AI technologies.",
+    degree: "Master's in Artificial Intelligence (AI)",
+  },
+   {
+    id: 1,
     img: Uni_logo,
     school: "The University of Agriculture, Peshawar",
     date: "Nov 2022 - Jul 2026",
