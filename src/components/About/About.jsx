@@ -49,8 +49,7 @@ const About = () => {
             digital solutions. I continuously expand my technical expertise and
             strive to write clean, secure, and maintainable code.
           </p>
-
-          <a
+          {/* <a
             href="public\Muhammad_Mansoor_CV.pdf"
             download
             target="_blank"
@@ -62,7 +61,20 @@ const About = () => {
             }}
           >
             DOWNLOAD CV
-          </a>
+          </a> */}
+
+<a
+  href="/Muhammad_Mansoor_CV.pdf"
+  download="Muhammad_Mansoor_CV.pdf"
+  className="inline-block mt-8 px-7 sm:px-8 py-3 text-sm sm:text-base md:text-lg font-bold text-white rounded-full transition-transform duration-300 hover:scale-105"
+  style={{
+    background: "linear-gradient(90deg, #8245ec, #a855f7)",
+    boxShadow: "0 0 15px #8245ec",
+  }}
+>
+  DOWNLOAD CV
+</a>
+
         </div>
 
         {/* Right Image */}
