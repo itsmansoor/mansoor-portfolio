@@ -51,7 +51,7 @@ const About = () => {
           </p>
 
           <a
-            href="public\Muhammad_Mansoor_Full_Stack_Developer_CV.pdf"
+            href="public\Muhammad_Mansoor_CV.pdf"
             download
             target="_blank"
             rel="noopener noreferrer"
